@@ -4,8 +4,8 @@ follow this process >>>>>>
 
  1. Extract your iso. 
  2. remove `autorun.inf`
- 3. Re-create iso again. 
+ 3. Re-create iso again. Try [freeisocreator](http://www.freeisocreator.com/) to create iso.
 
 Then boot it again. Hope this will fix it. 
 
-> NOTE: this method will boot int <b>BIOS</b> mode
+> NOTE: this method will boot int <b>BIOS</b> mode.
