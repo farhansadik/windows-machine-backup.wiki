@@ -1,0 +1,1 @@
+uninstall your gpu using `DDU` application
