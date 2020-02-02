@@ -1,0 +1,11 @@
+# ISO image extraction failure
+
+follow this process >>>>>>
+
+ 1. Extract your iso. 
+ 2. remove `autorun.inf`
+ 3. Re-create iso again. 
+
+Then boot it again. Hope this will fix it. 
+
+> NOTE: this method will boot int <b>BIOS</b> mode
