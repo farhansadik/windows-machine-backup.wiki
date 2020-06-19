@@ -8,8 +8,8 @@ Now when you uninstall your Linux just by deleting linux partition, you cant eit
 `bootsect.exe /nt60 sys /force`
 5. Your MBR will be updated.
 6. Now just restart your computer and you will see Windows 7/Vista is booting.
-7. For more info on BOOTSECT.EXE go to: http://technet.microsoft.com/en-us/library/cc749177%28WS.10%29.aspx
-OR
-Type `bootsect /?` in command prompt. If any problem exists shoot comments.
+7. For more info on BOOTSECT.EXE Type `bootsect /?` in command prompt. If any problem exists shoot comments.
 
 Happy Recovery.
+
+> This method is not tested!! 
