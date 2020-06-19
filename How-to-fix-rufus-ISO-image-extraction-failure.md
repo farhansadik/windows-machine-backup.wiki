@@ -8,4 +8,4 @@ follow this process >>>>>>
 
 Then boot it again. Hope this will fix it. 
 
-> NOTE: this method will boot int <b>BIOS</b> mode.
+> NOTE: this method will boot into <b>BIOS</b> mode.
