@@ -10,9 +10,9 @@ Even you can fork it and help me to get something better. You're welcome.
   SSD       : INTEL SSDSC2BW12 120GB
   HDD       : ATA TOSHIBA DT01ACA0 500GB
   MainBoard : Gigabyte H61M-S2PV rev2.2
-  GPU       : NVIDIA GTX 1050 Ti 4GB GDDR5
+  GPU       : AMD RX 470 4GB 
   OS [0]    : Arch Linux x86
-  OS [1]    : Windows 10 Pro v1909 (2019)
+  OS [1]    : Windows 10 Pro 20H2
 ```
 
 Farhan Sadik <br>
