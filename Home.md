@@ -5,14 +5,7 @@ Even you can fork it and help me to get something better. You're welcome.
 
 <b>My Desktop Configuration </b>
 ```
-  CPU       : Intel Core i5-3470 @ 4x 3.6GHz
-  RAM       : 8GB (2x4) 1333 Mhz DDR3
-  SSD       : INTEL SSDSC2BW12 120GB
-  HDD       : ATA TOSHIBA DT01ACA0 500GB
-  MainBoard : Gigabyte H61M-S2PV rev2.2
-  GPU       : AMD RX 470 4GB 
-  OS [0]    : Arch Linux x86
-  OS [1]    : Windows 10 Pro 20H2
+null
 ```
 
 Farhan Sadik <br>
