@@ -1,4 +1,4 @@
-# Windows (7/8/10)
+# Windows (7/10/11)
 please use `rufus`, to boot windows iso. visit rufus website to download [rufus](https://rufus.ie/).
 
 # Linux
