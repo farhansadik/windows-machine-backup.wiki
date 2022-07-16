@@ -2,4 +2,4 @@
 please use `rufus`, to boot windows iso. visit rufus website to download [rufus](https://rufus.ie/).
 
 # Linux
-use `woeusb` to boot windows iso on linux. `https://github.com/slacka/WoeUSB` you can find source code here, download and compile it. 
+use `woeusb` to boot windows iso on linux. [WoeUSB](https://github.com/WoeUSB/WoeUSB) you can find source code here, download and compile it. 
