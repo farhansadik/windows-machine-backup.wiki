@@ -49,3 +49,46 @@ HDMI detected, but after installing driver monitor turn into black. But DVI work
 connect to **HDMI** check it, if it work or not. (_this one works for me_) 
 
 Source ~ https://github.com/farhansadik/windows-machine-backup/wiki/No-signal-on-HDMI-after-installing-GPU-driver
+
+# Issue 3
+### AMD Driver Timeout (TDR)
+
+The AMD driver is responsible for the communication between the AMD graphics card in your system and the Operating system. If this driver crashes, the screen will go black, indicating that the GPU is not communicating with the OS and will recover shortly.
+
+![](https://i.redd.it/3y8ehtnj3cg71.png)
+
+**AMD Driver Timeout Error: What’s the Cause?**
+* Old and outdated Operating System (OS)
+* Less size of system virtual memory
+* Out of date, corrupt, or incompatible drivers
+* Improper Radeon configuration
+* Corrupted system files or the Windows registry
+* Overclock and overheat
+* Incompatible RAM and any defective system hardware could cause driver issues. 
+
+## Possible Solution 1 
+### Reinstall the AMD Graphics Driver
+If setting the default clock speed does not work, it could be the AMD driver itself that is faulty. Corrupted driver files are known to cause crashing issues. So, try removing these corrupted drivers, and [perform a fresh install](https://www.technewstoday.com/how-to-reinstall-amd-drivers/).
+
+1. [Download Display Driver Uninstaller (DDU](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)) and install the application.
+2. Boot your PC into [Safe Mode](https://www.technewstoday.com/safe-mode-windows-11/) and run DDU.
+3. Here, set the Device type to GPU and the Device to AMD.
+4. Click on Clean and restart. This will completely remove the display driver and all its files from the PC.
+![](https://www.technewstoday.com/wp-content/uploads/2023/03/uninstall-using-ddu-amd-driver.webp)
+5. Install Driver.
+
+## Possible Solution 2
+### Downgrade AMD Software
+Reinstalling the AMD graphics driver should work in most cases. But if it does not work, it could be a bug or error in the current version of AMD software. If so, try installing an older version of AMD software to check if it works.
+
+1. Uninstall driver using DDU from safe-mode. 
+2. Disconnect Internet Connection
+3. Pause Windows Update [**important**]
+4. Install older driver version. 
+
+
+**Source** <br>
+1. https://www.reddit.com/r/AMDHelp/comments/p11g6m/amd_softeware_detected_that_a_driver_timeout_has/
+2. https://www.alphr.com/amd-driver-timeout/
+3. https://www.makeuseof.com/amd-driver-timeout-tdr-windows/
+4. https://www.technewstoday.com/fix-amd-driver-crash/
