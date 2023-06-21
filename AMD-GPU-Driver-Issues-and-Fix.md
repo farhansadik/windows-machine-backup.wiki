@@ -29,3 +29,23 @@ You're good to go..
 **Source** <br>
 Thread 1 - https://answers.microsoft.com/en-us/windows/forum/all/the-version-of-amd-radeon-software-you-have/ac716650-617b-434a-abb7-21573cd4f3c1 <br>
 Thread 2 - https://www.makeuseof.com/windows-update-replaced-amd-graphics-drivers/
+
+# Issue 2 
+### No signal on HDMI after installing GPU driver
+
+This happens to me accidentally, even I've no idea why this was happened. After 2 days of research I've found some of tips, that would help to solve this issue. 
+
+**Issue**  <br>
+HDMI detected, but after installing driver monitor turn into black. But DVI works fine. 
+
+**Possible Solution**
+ * Reinstall Windows or you can change windows versions like **Win 10 21H2** to **Win 10 20H2** 
+ * Remove your current GPU driver using **DDU** from **safe mode**, then reinstall GPU drivers
+ * Try to change different GPU drivers, old driver's or newer(latest **WHQL Stable**) drivers
+ * Try to update bios 
+ * Try lower regulation from active output and then connect it to hdmi. 
+ * Install older driver and then connect to hdmi, if it works then update to newer or stable GPU driver. 
+ * If **DVI** or **Display Port** works then reinstall windows windows using that port, and then install older driver. After that 
+connect to **HDMI** check it, if it work or not. (_this one works for me_) 
+
+Source ~ https://github.com/farhansadik/windows-machine-backup/wiki/No-signal-on-HDMI-after-installing-GPU-driver
