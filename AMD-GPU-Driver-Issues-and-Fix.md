@@ -10,6 +10,21 @@ This error occurs when Windows updates install the UWP (Universal Windows Platfo
 
 In **Device Manager**, look for and expand the **Display Adapters** section. Here, select the **AMD Radeon (TM) graphics** device and perform a driver rollback. Once done, restart your computer and check for any improvements. If the **Roll Back Driver** option is greyed out, you can't perform a rollback for the selected device.
 
+![](https://static1.makeuseofimages.com/wordpress/wp-content/uploads/2023/03/amd-radeon-display-adapter-driver-roll-back.jpg?q=50&fit=crop&w=1500&dpr=1.5)
+
+
+## Possible Solution 2
+### Reinstall Driver [recommended]
+
+Follow those steps: 
+1. Download [DDU](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html) and unzip it. 
+2. Disconnect Internet Connection.
+3. Go to Safe Mode and Uninstall driver using DDU. 
+4. Install driver, latest or older ones. 
+5. Pause Windows Update
+5. Activate Internet Connection... 
+
+You're good to go.. 
 
 **Source** <br>
 Thread 1 - https://answers.microsoft.com/en-us/windows/forum/all/the-version-of-amd-radeon-software-you-have/ac716650-617b-434a-abb7-21573cd4f3c1 <br>
