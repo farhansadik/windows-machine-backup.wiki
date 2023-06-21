@@ -1,4 +1,4 @@
-This happens to me accidently, even I've no idea why this was happened. After 2 days of research I've found some of tips, that would help to solve this issue. 
+This happens to me accidentally, even I've no idea why this was happened. After 2 days of research I've found some of tips, that would help to solve this issue. 
 
 > ### Issue  <br>
 > HDMI detected, but after installing driver monitor turn into black. But DVI works fine. 
