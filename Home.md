@@ -14,6 +14,3 @@ Even you can fork it and help me to get something better. You're welcome.
   OS [0]    : Arch Linux x86
   OS [1]    : Windows 10 Pro 21H2 
 ```
-
-Farhan Sadik <br>
-Square Development group
