@@ -1,4 +1,16 @@
-## GUI BIOS Flash Method 
+# Warning
+First, DO NOT FLASH YOUR GPU BIOS!!!
+
+So there might be some reasons why some want to flash their GPU BIOS, mostly to get one or more of the following:
+
+1. Higher Power Limit
+2. Higher Clock Speeds
+3. Higher Voltages
+4. Unlock some GPU Shader Cores.
+
+# DO IT ON YOUR OWN RISK! 
+
+### GUI BIOS Flash Method 
 
 1. Extract `amdvbflash_win_3.15.zip`
 2. Open `AMDVBFlashDriverInstaller.exe` and enter command `i` as "Install the AMDVBFlash Driver". After that don not close that window, keep it open. 
@@ -6,12 +18,13 @@
 4. Save your current bios before doing anything. If anything bad happens, it might help. 
 5. Load your proffered bios image. Take a look at the screenshot below. Make sure VBIOS P/N is matched! otherwise it wont work. 
 
+![](https://github.com/farhansadik/windows-machine-backup/blob/master/RX%20580/BIOS_ROMS/amdvbflash2.PNG)
 
 4. Then click on program. 
 5. You're done.
 
 
-## Force Unlock using command line
+### Force Unlock using command line
 
 This is the tutorial that had the CLI forcing the ROM to unlock. You can read the resource links for better understanding.
 
