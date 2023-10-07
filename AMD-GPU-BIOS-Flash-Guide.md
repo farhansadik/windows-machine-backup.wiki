@@ -1,14 +1,14 @@
 # Warning
-First, DO NOT FLASH YOUR GPU BIOS!!!
+First, DO NOT FLASH YOUR GPU BIOS, IF YOU'VE NO KNOWLEDGE ABOUT IT. 
 
 So there might be some reasons why some want to flash their GPU BIOS, mostly to get one or more of the following:
 
-1. Higher Power Limit
-2. Higher Clock Speeds
-3. Higher Voltages
-4. Unlock some GPU Shader Cores.
+1. To get higher Power Limit, Clock Speeds and Voltages
+2. Unlock some GPU Shader Cores.
+3. Currented BIOS or can't recognize its hardware
+4. Failed to install/update driver 
 
-# DO IT ON YOUR OWN RISK! 
+# DO IT ON YOUR OWN RISK! MIGHT KILL YOUR GPU.
 
 ### GUI BIOS Flash Method 
 
