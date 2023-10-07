@@ -1,7 +1,6 @@
 Welcome to the windows-setup wiki!
 
-I've created this repo for storing my data into internet. This is only for my personal use. If u need any data/info of mine you can use it. You can modify it if you want. Please do not use any data for commercial.
-Even you can fork it and help me to get something better. You're welcome.
+I've created this repo for storing my data into internet as backup. That's for my personal usage. If you need any data/info of mine you can use it. You can modify it if you want. Even you can fork it and help me to get something better. You're welcome.
 
 <b>My Desktop Configuration </b>
 ```
@@ -10,7 +9,7 @@ Even you can fork it and help me to get something better. You're welcome.
   SSD       : Walton Antique 256GB nvme m.2 SSD 
   HDD       : ATA TOSHIBA DT01ACA0 500GB
   MainBoard : Gigabyte B450M DS3H V2 Rev v1.0
-  GPU       : AMD RX 470 4GB 
-  OS [0]    : Arch Linux x86
-  OS [1]    : Windows 10 Pro 21H2 
+  GPU       : Sapphire Pulse RX 580 8GB
+  OS [0]    : Fedora Workstation 38
+  OS [1]    : Windows 10 Pro 22H2 
 ```
